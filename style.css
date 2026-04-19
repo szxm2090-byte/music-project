@@ -1,0 +1,384 @@
+:root {
+    --primary-dark: #1a1a2e;
+    --primary-accent: #e43f5a;
+    --secondary-accent: #16213e;
+    --text-light: #f5f5f5;
+    --text-dark: #2c2c2c;
+    --bg-light: #fefefe;
+    --border-color: #e0e0e0;
+    --font-main: 'Segoe UI', 'Roboto', sans-serif;
+    --font-serif: 'Georgia', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    line-height: 1.7;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 25px;
+}
+
+/* ТИТУЛЬНАЯ СТРАНИЦА */
+#title-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    border-bottom: 5px solid var(--primary-accent);
+}
+
+#title-page .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.school {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+.school-name {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.city {
+    font-size: 1.2rem;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding: 10px 0;
+    width: fit-content;
+    margin: 0 auto 20px;
+}
+
+.main-title {
+    font-family: var(--font-serif);
+    font-size: 3.5rem;
+    margin: 30px 0 10px;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.sub-title {
+    font-size: 1.4rem;
+    font-weight: 300;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto;
+    border-left: 4px solid var(--primary-accent);
+    padding-left: 20px;
+    text-align: left;
+}
+
+.work-type {
+    font-size: 1.4rem;
+    margin-top: 40px;
+    background: rgba(255,255,255,0.1);
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 40px;
+    backdrop-filter: blur(5px);
+}
+
+.author-info {
+    margin-top: 60px;
+    font-size: 1.2rem;
+}
+
+.student-name, .teacher-name {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: var(--primary-accent);
+    margin-top: 5px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(228, 63, 90, 0.5);
+}
+
+.city-year {
+    margin-top: 80px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* НАВИГАЦИЯ */
+#table-of-contents {
+    background: var(--secondary-accent);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-bottom: 2px solid var(--primary-accent);
+}
+
+#table-of-contents .container {
+    padding: 15px 25px;
+}
+
+#table-of-contents h2 {
+    margin-bottom: 15px;
+    color: var(--primary-accent);
+}
+
+#table-of-contents ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+#table-of-contents a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+
+#table-of-contents a:hover {
+    color: var(--primary-accent);
+    text-decoration: underline;
+}
+
+/* СЕКЦИИ */
+.content-section {
+    padding: 50px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.content-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: var(--primary-dark);
+    border-bottom: 3px solid var(--primary-accent);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.content-section h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.content-section p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* Блок с проблемой */
+.highlight-bg {
+    background-color: #fff3e0;
+    border-left: 8px solid var(--primary-accent);
+}
+
+/* Сетка для целей и задач */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.goals-box, .tasks-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--primary-accent);
+}
+
+.tasks-box ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.tasks-box li {
+    margin-bottom: 12px;
+}
+
+/* Темный акцент для героической главы */
+.dark-accent {
+    background-color: #1e1e2f;
+    color: var(--text-light);
+}
+
+.dark-accent h2 {
+    color: rgb(255, 255, 255);
+}
+
+.dark-accent p {
+    color: #ddd;
+}
+
+/* АУДИОПЛЕЕРЫ И КНОПКИ */
+.audio-player {
+    background: #eef2f7;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 30px 0;
+    border-left: 5px solid var(--primary-accent);
+}
+
+.light-player {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-left: 5px solid var(--primary-accent);
+}
+
+.light-player h4 {
+    color: white;
+}
+
+.audio-player h4 {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--secondary-accent);
+}
+
+.light-player h4 {
+    color: white;
+}
+
+.audio-caption {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    font-style: italic;
+    margin: 10px 0 0;
+}
+
+.light-player .audio-caption {
+    color: #ccc;
+}
+
+/* Кнопка для видео */
+.listen-btn {
+    display: inline-block;
+    background: var(--primary-accent);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 40px;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    transition: background 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.listen-btn i {
+    margin-right: 8px;
+}
+
+.listen-btn:hover {
+    background: #b21e3a;
+    transform: translateY(-2px);
+    text-decoration: none;
+    color: white;
+}
+
+.light-player .listen-btn {
+    background: white;
+    color: var(--primary-dark);
+    border: 2px solid var(--primary-accent);
+}
+
+.light-player .listen-btn:hover {
+    background: var(--primary-accent);
+    color: white;
+}
+
+/* Интерактивная цитата */
+.interactive-quote {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.4rem;
+    text-align: center;
+    margin-top: 30px;
+    border: 1px dashed var(--primary-accent);
+}
+
+/* СПИСОК ЛИТЕРАТУРЫ */
+.sources-list {
+    padding-left: 20px;
+}
+
+.sources-list li {
+    margin-bottom: 20px;
+    word-break: break-word;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 15px;
+}
+
+.sources-list a {
+    color: var(--primary-accent);
+    text-decoration: none;
+    font-weight: bold;
+    word-break: break-all;
+}
+
+.sources-list a:hover {
+    text-decoration: underline;
+}
+
+/* ФУТЕР */
+footer {
+    background: var(--primary-dark);
+    color: #aaa;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9rem;
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .school-name {
+        font-size: 1.5rem;
+    }
+    
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    
+    #table-of-contents ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    #table-of-contents {
+        position: relative;
+    }
+    
+    .audio-player {
+        padding: 15px;
+    }
+}
